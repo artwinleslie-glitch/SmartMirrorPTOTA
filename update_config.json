@@ -1,9 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "4.3.1",
-  "apkUrl": "https://github.com/artwinleslie-glitch/SmartMirrorPTOTA/releases/download/v4.3.1/app-release.apk",
-  "apkUrlCn": "https://ghfast.top/https://github.com/artwinleslie-glitch/SmartMirrorPTOTA/releases/download/v4.3.1/app-release.apk",
-  "changelog": "1. Fix skin age always showing 38 - now calculated from actual skin tone analysis (brightness, redness, dullness) instead of random number\n2. Skin age now factors in user's actual age for realistic estimation",
-  "md5": "c3a52ccfa1fabf9c6ed17613ac03490e",
-  "forceUpdate": false
+  "versionCode": 10,
+  "versionName": "4.4.0",
+  "apkUrl": "https://github.com/artwinleslie-glitch/SmartMirrorPTOTA/releases/download/v4.4.0/app-release.apk",
+  "mirrorUrl": "https://ghfast.top/https://github.com/artwinleslie-glitch/SmartMirrorPTOTA/releases/download/v4.4.0/app-release.apk",
+  "md5": "47e5c1212bb03189890318a622dc3cae",
+  "changelog": "v4.4.0: Demo Mode for exhibition (no reports saved); one-time face login session for all tests with 5-min auto timeout; face detection rotation fallback for MTK devices; skin age RGB analysis fix; OTA signature conflict detection"
 }
